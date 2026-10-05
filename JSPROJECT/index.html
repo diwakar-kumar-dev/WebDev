@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Todo App</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+```
+
+</head>
+
+<body class="min-h-screen  flex items-center justify-center p-5">
+
+```
+<!-- Todo Container -->
+<div class="w-full max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden">
+
+    <!-- Header -->
+    <div class="bg-indigo-600 px-6 py-5 text-white">
+        <h1 class="text-3xl font-bold">My Todo List</h1>
+        <p class="text-indigo-200 text-sm mt-1">
+            Organize your tasks and stay productive 
+        </p>
+    </div>
+
+    <!-- Todo Form -->
+    <form id="to-do" class="p-6">
+
+        <div class="flex gap-3">
+
+            <!-- Input -->
+            <input
+                id="todo-input"
+                type="text"
+                placeholder="Enter task description..."
+                class="flex-1 border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"
+            >
+
+            <!-- Add Button -->
+            <button
+                type="submit"
+                class="bg-indigo-600 text-white px-5 py-3 rounded-lg font-semibold hover:bg-indigo-700 active:scale-95 transition duration-200"
+            >
+                Add
+            </button>
+
+        </div>
+
+        <div class="flex gap-50">
+            <p>Task (1)</p>
+            <p> Completed : 0</p>
+        </div>
+
+        <!-- Todo List -->
+        <ul id="todo-list" class="mt-6 space-y-3">
+            <li>
+                <input type="checkbox" name="" id="">
+                <p>go to gym</p>
+                <div class="flex gap-2">
+                    <button>edit</button>
+                    <button>delete</button>
+                </div>
+            </li>
+            <!-- Todos will be added here using JavaScript -->
+        </ul>
+
+    </form>
+
+</div>
+
+<!-- JavaScript -->
+<script src="index.js"></script>
+```
+
+</body>
+
+</html>
