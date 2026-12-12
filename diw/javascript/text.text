@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>rock paper Scissors</p>
+    <button onclick="playGame('rock');">Rock</button>
+
+    
+    <button onclick="playGame('rock');">Paper</button>
+
+    
+    <button onclick="playGame('rock');">Scissors</button>
+
+
+    <script>
+        function playGame(playerMove){
+            const computerMove = pickComputerMove();
+            let result = '';
+            if(playerMove === 'Scissors'){
+                if(computerMove === 'rock'){
+                    result = 'you lose. ';
+
+                }else if(computerMove === 'paper'){
+                    result ='you win. ';
+                }else if(computerMove === 'scissors'){
+                    result ='Tie. ';
+                }
+            }else if(playerMove === 'paper'){
+                if(computerMove === 'rock'){
+                    result = 'you win.';
+                }else if(computerMove === 'paper'){
+                    result ='tie';
+
+                }else if(computerMove === 'scissors'){
+                    result = 'you lose'
+                }
+            }else if(playerMove === 'scissors'){
+                if(computerMove === 'rock'){
+                    result = 'you win.';
+                }else if(computerMove === 'paper'){
+                    result ='tie';
+
+                }else if(computerMove === 'scissors'){
+                    result = 'you lose'
+                }
+            }
+        }
+        
+    </script>
+</body>
+</html>

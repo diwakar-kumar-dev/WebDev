@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    <script>
+       /* const product ={name: 'socks',
+            price: 1000
+        };
+        console.log(product);
+        console.log(product.name);
+        console.log(product.price);
+
+        product.name ='cotton socks';
+        console.log(product);
+
+        product.newProporty = true;
+        console.log(product);
+
+        delete product.newProporty;
+        console.log(product); */
+
+
+
+        const product2 ={
+            name: 'shirt',
+            ['delivery-time']: '1 day',
+            radting:{
+                stars: 4.5,
+                count:87,
+            },
+            fun : function fun1(){
+                console.log('function inside object');
+            }
+        };
+        console.log(product2);
+        console.log(product2.name);
+        console.log(product2['name']);
+        document.write(product2['delivery-time']);
+
+        console.log(product2.radting.stars);
+        product2.fun();
+
+
+        // Built-in JSON object
+       console.log (JSON.stringify(product2)); // It convert js function into JSON 
+
+       const jsonString = JSON.stringify(product2);
+      console.log ( JSON.parse(jsonString));
+
+    </script>
+</body>
+</html>
